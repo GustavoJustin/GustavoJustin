@@ -21,8 +21,9 @@ I'm looking for my first role in software development, with a focus on **front-e
 </p>
 
 <p>
-  <img align="right" src="https://cdn.jsdelivr.net/gh/GustavoJustin/GustavoJustin@main/dino.gif" width="114" height="50" alt="Blue pixel dinosaur">
+<img align="right" src="https://cdn.jsdelivr.net/gh/GustavoJustin/GustavoJustin@main/dino.gif" width="102" alt="Blue pixel dinosaur">
 </p>
+
 
 ## Selected projects
 
