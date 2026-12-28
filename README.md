@@ -1,32 +1,50 @@
-# <Hello! I'm Gustavo Justin>
-☞( '◡' )☜ I'm 17 years old and I study IT at the SENAI Salto technology school
+![Star Wars](https://cdn.jsdelivr.net/gh/GustavoJustin/GustavoJustin@main/Starwars.gif)
 
+<h1 align="center">Gustavo Justin Francisco</h1>
 
-# 🖥️ Languages
-(☞'◡')☞ In the next 2 years I'll learn these programming languages on SENAI:
-
-<img src="https://github.com/GustavoJustin/GustavoJustin/blob/main/dinossauro%20azul.gif" alt="gif de um dinossauro azul" min-width="300px" max-width="300px" width="300px" align="right">
-
-<p align="left">
-    <img src="https://github.com/user-attachments/assets/532799cd-7ce9-425d-83e3-7f917707a3ec" />
-</p> 
-<p align="left"> 
-    <img src="https://github.com/user-attachments/assets/edf1e19f-9d8a-4090-9c03-c2c9a61ca6c4" />
-</p> 
-<p align="left"> 
-    <img src="https://github.com/user-attachments/assets/9a2a954e-c27f-44f3-901b-1d833f038fcb" />
-</p> 
-<p align="left">
-    <img src="https://github.com/user-attachments/assets/8e7b240a-4fc2-4840-af8b-40f87bd566de" />
+<p align="center">
+  <strong>Junior Developer</strong> &nbsp;·&nbsp; Web &amp; Mobile &nbsp;·&nbsp; Salto, Brazil
 </p>
 
+<p align="center">
+  <a href="mailto:gustavojustin77@gmail.com">Email me</a> &nbsp; / &nbsp;
+  <a href="#selected-projects">Selected projects</a> &nbsp; / &nbsp;
+  <a href="https://github.com/GustavoJustin?tab=repositories">All repositories</a>
+</p>
 
-# 📱 Contact 
+I recently completed a **technical diploma in Systems Development at SENAI Salto**. I like working on both sides of a feature, from designing the screen people use to deciding how to store the data behind it.
 
-[![image](https://img.shields.io/badge/gustavojustin77@gmail.com-Gmail-red?style=flat&logo=gmail&logoColor=red)](mailto:gustavojustin77@gmail.com)
-[![Student Email](https://img.shields.io/badge/gustavo.j.francisco@aluno.senai.br-Student-red?style=flat&logo=gmail&logoColor=red)](mailto:gustavo.j.francisco@aluno.senai.br)
+I'm looking for my first role in software development, with a focus on **front-end and mobile applications**.
 
-# 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/GustavoJustin/GustavoJustin/blob/main/Starwars.gif">
-  <img alt="https://github.com/GustavoJustin/GustavoJustin/blob/main/Starwars.gif">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react,mysql,git&amp;theme=dark" width="350" alt="HTML, CSS, JavaScript, Tailwind CSS, React, MySQL and Git">
+</p>
+
+<p>
+  <img align="right" src="https://cdn.jsdelivr.net/gh/GustavoJustin/GustavoJustin@main/dino.gif" width="114" height="50" alt="Blue pixel dinosaur">
+</p>
+
+## Selected projects
+
+### [Docisis](https://github.com/GustavoJustin/Projeto_Docisis) &nbsp;·&nbsp; Inventory management
+
+A team project at SENAI that helps staff track incoming and outgoing stock, manage suppliers and generate reports. I worked on the **web interface** and helped design the **MySQL database schema**.
+
+`HTML` `Tailwind CSS` `JavaScript` `MySQL`
+
+### [Ludex](https://github.com/GustavoJustin/projeto_jogos_mobile_somativa) &nbsp;·&nbsp; Mobile media library
+
+A mobile app for keeping track of games, movies and TV shows. Users can sort titles by progress, log playtime and write reviews. The app saves the library locally on the device.
+
+`React Native` `Expo` `AsyncStorage`
+
+## Beyond the code
+
+- **Coursework** · At SENAI, I practiced building REST APIs, testing JavaScript code and designing accessible web pages.
+- **Robotics** · I spent three years competing in FIRST LEGO League and one year in the Brazilian Robotics Olympiad (OBR) at SESI Salto.
+- **Additional training** · I studied AI fundamentals and prompt engineering at SENAI Salto.
+- **Languages** · Native Portuguese and intermediate English.
+
+<p align="center">
+  <strong>Get in touch</strong> &nbsp;·&nbsp; <a href="mailto:gustavojustin77@gmail.com">gustavojustin77@gmail.com</a>
+</p>
